@@ -59,7 +59,7 @@ async function main() {
 
   const outputDir = path.resolve("output");
   fs.mkdirSync(outputDir, { recursive: true });
-  const outFile = path.join(outputDir, `validated-tasks-${Date.now()}.json`);
+  const outFile = path.join(outputDir, "validated-tasks.json");
   fs.writeFileSync(outFile, JSON.stringify(validatedPackages, null, 2));
 
   console.log(`[4/4] Done! Saved ${validatedPackages.length}/${candidates.length} verified tasks to ${outFile}`);
