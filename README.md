@@ -1,4 +1,4 @@
-# Coding Task Factory — Innodata AI Hackathon 2026
+# Coding Task Factory —
 
 An automated, self-healing pipeline that ingests any TypeScript/JavaScript repository and produces verified, benchmark-ready software engineering tasks (`new_feature`, `feature_change`, `bug_fix`) complete with problem statements, reference patches, automated test suites, and deterministic **Fail-to-Pass + Regression** execution evidence.
 
